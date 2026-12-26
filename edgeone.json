@@ -1,0 +1,20 @@
+{
+  "headers": [
+    {
+      "source": "/flutter_bootstrap.js",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache" }
+      ]
+    },
+    {
+      "source": "/flutter.js",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache" }
+      ]
+    }
+  ],
+  "caches": [
+    { "source": "/flutter_bootstrap.js", "cacheTtl": 0 },
+    { "source": "/flutter.js", "cacheTtl": 0 }
+  ]
+}
